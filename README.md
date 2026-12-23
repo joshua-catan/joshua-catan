@@ -94,7 +94,6 @@ public class CurrentProject
 
 ## $ connect
 
-- **GitHub** — [@joshua-catan](https://github.com/joshua-catan)
 - **Google Play** — [mestStudios](https://play.google.com/store/apps/developer?id=mestStudios)
 
 ---
