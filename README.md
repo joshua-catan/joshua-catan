@@ -4,33 +4,28 @@
 
 ---
 
-## $ whoami
+## whoami
 
 ```javascript
 const joshua = {
     name: "Joshua Catan",
     location: "Philippines 🇵🇭",
     studio: "mestStudios",
-    occupation: [
-        "Indie Game Developer",
-        "Web Developer",
-        "IT Student"
-    ],
     currentlyLearning: [
         "React",
         "JavaScript",
-        "Web Development"
+        "C#"
     ],
     interests: [
         "Game Development",
-        "Gameplay Programming",
-        "Game Engines"
+        "Web Development",
+        "Game Engines",
     ],
     status: "Building and learning..."
 };
 ```
 
-## $ technologies --list
+## technologies --list
 
 ### Programming Languages
 
@@ -64,19 +59,9 @@ const joshua = {
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="45" height="45" />
 </p>
 
-### Development Tools
-
-<p align="left">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="45" height="45" />
-    &nbsp;
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="45" height="45" />
-    &nbsp;
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="45" height="45" />
-</p>
-
 ---
 
-## $ projects --active
+## projects --active
 
 ```csharp
 public class CurrentProject
